@@ -1,0 +1,11 @@
+Pairing method: auto_pair_score
+XZ: 153.swc + 225.swc | align: mirror_y+rotate | traces used: A+B
+XZ alignment errors: rotate 90.578449; mirror_x 4.600487; mirror_y 4.600487; mirror_xy 90.578449
+YZ: 189.swc + 261.swc | align: mirror_x+rotate | traces used: A+B
+YZ alignment errors: rotate 44.463777; mirror_x 10.784156; mirror_y 10.784156; mirror_xy 44.463777
+mm_per_px: 0.00631051235243959
+anchor_window_mm: 2
+trim_base_mm: 0.05
+n_grid: 1000
+jump_thresh_mm: 1.5
+Total 3D root length (mm): 15.0949006184234
